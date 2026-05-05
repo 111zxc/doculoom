@@ -1,0 +1,14 @@
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+test_outputs/
+outputs/
+images/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.log
