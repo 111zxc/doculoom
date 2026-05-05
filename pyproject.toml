@@ -1,0 +1,23 @@
+[project]
+name = "doculoom"
+version = "0.1.0"
+description = "Backend document template engine for DocuLoom"
+requires-python = ">=3.11"
+dependencies = [
+    "docxtpl>=0.16.8",
+    "docxcompose>=1.4.0",
+    "python-docx>=1.1.2",
+    "pydantic>=2.0.0",
+    "PyYAML>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["doculoom*"]
