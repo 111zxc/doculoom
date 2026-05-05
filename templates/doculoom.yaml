@@ -1,0 +1,124 @@
+version: 1
+document_type: templates
+description: ''
+template_dir: templates
+master:
+  template: master.docx
+  slots:
+    titul_block:
+      role: block
+      description: ''
+      accepts:
+      - titul
+      required: true
+      multiple: false
+    body_block:
+      role: body
+      description: ''
+      accepts:
+      - conclusion
+      - image
+      - paragraph
+      - titul
+      required: true
+      multiple: true
+    conclusion_block:
+      role: block
+      description: ''
+      accepts:
+      - conclusion
+      required: true
+      multiple: false
+blocks:
+  conclusion:
+    template: conclusion.docx
+    layout:
+      page_break_before: false
+      page_break_after: false
+    description: ''
+    fields:
+      conclusion_text:
+        type: text
+        description: ''
+        example: ''
+  image:
+    template: image.docx
+    layout:
+      page_break_before: false
+      page_break_after: false
+    description: ''
+    fields:
+      image_description:
+        type: text
+        description: ''
+        example: ''
+      image_source:
+        type: image
+        description: ''
+        example: ''
+      image_number:
+        type: text
+        description: ''
+        example: ''
+      image_title:
+        type: text
+        description: ''
+        example: ''
+  paragraph:
+    template: paragraph.docx
+    layout:
+      page_break_before: false
+      page_break_after: false
+    description: ''
+    fields:
+      text:
+        type: text
+        description: ''
+        example: ''
+  titul:
+    template: titul.docx
+    layout:
+      page_break_before: false
+      page_break_after: false
+    description: ''
+    fields:
+      faculty_title:
+        type: text
+        description: ''
+        example: ''
+      kafedra_title:
+        type: text
+        description: ''
+        example: ''
+      pr_number:
+        type: text
+        description: ''
+        example: ''
+      discipline_title:
+        type: text
+        description: ''
+        example: ''
+      group:
+        type: text
+        description: ''
+        example: ''
+      student_fullname:
+        type: text
+        description: ''
+        example: ''
+      teacher_fullname:
+        type: text
+        description: ''
+        example: ''
+      day:
+        type: text
+        description: ''
+        example: ''
+      month:
+        type: text
+        description: ''
+        example: ''
+      year:
+        type: text
+        description: ''
+        example: ''

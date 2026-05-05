@@ -1,0 +1,56 @@
+{
+  "document_type": "templates",
+  "blocks": [
+    {
+      "type": "titul",
+      "slot": "titul_block",
+      "data": {
+        "faculty_title": "Институт информационных технологий",
+        "kafedra_title": "Кафедра программной инженерии",
+        "pr_number": "1",
+        "discipline_title": "Инструментальные средства разработки ПО",
+        "group": "ИКМО-01-25",
+        "student_fullname": "Тестовый Студент",
+        "teacher_fullname": "Тестовый Преподаватель",
+        "day": "5",
+        "month": "мая",
+        "year": "2026"
+      }
+    },
+    {
+      "type": "paragraph",
+      "slot": "body_block",
+      "data": {
+        "text": "Первый абзац отчета, описанный в JSON-модели генерации."
+      }
+    },
+    {
+      "type": "image",
+      "slot": "body_block",
+      "data": {
+        "image_description": "Ниже расположен рисунок, вставленный из JSON-модели.",
+        "image_source": {
+          "type": "image",
+          "path": "images/456.jpg",
+          "width_mm": 120
+        },
+        "image_number": "1",
+        "image_title": "Пример изображения"
+      }
+    },
+    {
+      "type": "paragraph",
+      "slot": "body_block",
+      "data": {
+        "text": "Второй абзац показывает, что body может содержать повторяющиеся блоки."
+      }
+    },
+    {
+      "type": "conclusion",
+      "slot": "conclusion_block",
+      "data": {
+        "conclusion_text": "Документ успешно собран из манифеста и JSON-запроса."
+      }
+    }
+  ]
+}
